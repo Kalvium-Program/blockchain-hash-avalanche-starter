@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>NovaBank Hash Lab</title>
+  <link rel="stylesheet" href="lab.css">
+  <script defer src="lab.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">NOVABANK · PRACTICE DATA</p>
+      <h1>Hash Avalanche Lab</h1>
+      <p>Compare an incoming payout record with the approved copy. Only use the synthetic record on this page.</p>
+    </header>
+
+    <div class="choices" role="group" aria-label="Choose an assignment task">
+      <button type="button" data-case="control" aria-pressed="true">1 · Exact copy</button>
+      <button type="button" data-case="edit" aria-pressed="false">2 · One-bit edit</button>
+      <button type="button" data-case="newline" aria-pressed="false">3 · Extra line</button>
+    </div>
+
+    <section class="work" aria-labelledby="case-title">
+      <h2 id="case-title">Task 1: Exact copy</h2>
+      <p id="case-help">Load the approved text into the incoming field. Compare it without making any edits.</p>
+      <div class="inputs">
+        <div><span class="label">Approved record</span><pre id="baseline">PAYOUT-18|INR|54000</pre><p class="hint">Reference stays fixed.</p></div>
+        <div><label class="label" for="candidate">Incoming record</label><textarea id="candidate" rows="2" maxlength="100" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="case-help"></textarea></div>
+      </div>
+      <div class="actions"><button id="copy" type="button">Copy approved text into field</button><button id="compare" class="primary" type="button">Compare SHA-256</button></div>
+      <p id="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="results" aria-labelledby="result-title" hidden>
+      <h2 id="result-title">Comparison results</h2>
+      <div class="metrics">
+        <div><span>Input bit changes</span><strong id="input-diff"></strong></div>
+        <div><span>Digest bit changes</span><strong id="digest-diff"></strong></div>
+        <div><span>SHA-256 digests</span><strong id="match"></strong></div>
+      </div>
+      <table aria-label="Exact bytes and full digests">
+        <tbody>
+          <tr><th scope="row">Approved bytes</th><td id="left-bytes"></td></tr>
+          <tr><th scope="row">Incoming bytes</th><td id="right-bytes"></td></tr>
+          <tr><th scope="row">Approved digest</th><td id="left-hash"></td></tr>
+          <tr><th scope="row">Incoming digest</th><td id="right-hash"></td></tr>
+        </tbody>
+      </table>
+      <p class="hint">Bytes are displayed in hexadecimal. <code>0a</code> is a newline.</p>
+    </section>
+
+    <section id="writeup" aria-labelledby="note-title" hidden>
+      <h2 id="note-title">Review note</h2>
+      <label for="note">In two or three sentences, use your readings from Tasks 2 and 3. Explain what changed in each input, why the counts don’t tell you which amount changed, and what you’d check before releasing the payout.</label>
+      <textarea id="note" rows="4" maxlength="650" spellcheck="true" placeholder="Write your own note here. It stays in this tab."></textarea>
+    </section>
+    <noscript><p>Turn on JavaScript to calculate hashes. This lab does not send input to a server.</p></noscript>
+  </main>
+</body>
+</html>
