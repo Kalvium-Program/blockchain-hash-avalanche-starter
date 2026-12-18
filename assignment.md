@@ -1,4 +1,4 @@
-
+**20 minutes total:** 4 minutes for the control, 5 for the one-bit edit, and 11 for the formatting check and PDF.
 
 NovaBank compares incoming payout records with a copy saved at approval. A teammate thinks that if many hash bits change, a large amount of money must have changed. Compare an amount edit with a formatting-only edit to test that claim. Then recommend what the reviewer should check before releasing the payout.
 
@@ -6,7 +6,7 @@ NovaBank compares incoming payout records with a copy saved at approval. A teamm
 
 [Open the lab](https://kalvium-program.github.io/blockchain-hash-avalanche-starter/) · [GitHub starter and offline instructions](https://github.com/Kalvium-Program/blockchain-hash-avalanche-starter)
 
-No code changes or GitHub account needed. Use **Copy approved text into field** to reset the input. Take each screenshot before switching tasks. The times include taking screenshots and putting them into one PDF.
+No code changes or GitHub account needed. Use **Copy approved text into field** to reset the input. Take each screenshot before switching tasks. Budget time for screenshots and PDF assembly within the 20 minutes.
 
 ## Task 1: Establish a Control 
 
